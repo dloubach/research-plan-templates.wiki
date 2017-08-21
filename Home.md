@@ -1,5 +1,10 @@
 # [Good] tools for daily-basis use.
 
+**LaTeX**  
+LaTeX is free software under the terms of the LaTeX Project Public License (LPPL).  
+http://tug.ctan.org/info/lshort/english/lshort.pdf  
+https://www.latex-project.org/get/  
+
 **Emacs**  
 An extensible, customizable, free text editor — and more  
 https://www.gnu.org/software/emacs/  
