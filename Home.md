@@ -1,0 +1,28 @@
+# [Good] tools for daily-basis use.
+
+**Emacs**  
+An extensible, customizable, free text editor — and more  
+https://www.gnu.org/software/emacs/  
+
+_A couple of useful packages to use with Emacs_
+
+* **Org mode**  
+Org mode is for keeping notes, maintaining TODO lists, planning projects, and authoring documents with a fast and effective plain-text system.  
+http://orgmode.org/
+
+* **AUCTeX**  
+AUCTeX is an extensible package for writing and formatting TeX files in GNU Emacs and XEmacs.  
+https://www.gnu.org/software/auctex/
+
+* **RefTeX**  
+RefTeX is a specialized package for support of labels, references, citations, and the indices in LaTeX.  
+https://www.gnu.org/software/auctex/reftex.html
+
+* **Magit**  
+Magit is an interface to the version control system Git, implemented as an Emacs package.  
+https://magit.vc  
+
+
+**Git**  
+Free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.  
+Book: https://git-scm.com/book/en/v2
