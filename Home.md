@@ -31,3 +31,8 @@ https://magit.vc
 **Git**  
 Free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.  
 Book: https://git-scm.com/book/en/v2
+
+
+**JabRef**  
+JabRef is an open source bibliography reference manager.  
+http://www.jabref.org/  
