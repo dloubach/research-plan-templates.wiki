@@ -1,6 +1,7 @@
-# [Good] tools for daily-basis use.
+# [Good] tools for daily-basis use
 
 **LaTeX**  
+It is a typesetting system for producing scientific and mathematical documents of high typographical quality.  
 LaTeX is free software under the terms of the LaTeX Project Public License (LPPL).  
 http://tug.ctan.org/info/lshort/english/lshort.pdf  
 https://www.latex-project.org/get/  
@@ -8,6 +9,7 @@ https://www.latex-project.org/get/
 **Emacs**  
 An extensible, customizable, free text editor — and more  
 https://www.gnu.org/software/emacs/  
+https://www.gnu.org/software/emacs/emacs-paper.html  
 
 _A couple of useful packages to use with Emacs_
 
