@@ -6,6 +6,8 @@ LaTeX is free software under the terms of the LaTeX Project Public License (LPPL
 http://tug.ctan.org/info/lshort/english/lshort.pdf  
 https://www.latex-project.org/get/  
 
+[A summary of the TeX project by Prof. Knuth](https://www.webofstories.com/play/donald.knuth/70)  
+
 ## Emacs
 An extensible, customizable, free text editor — and more  
 https://www.gnu.org/software/emacs/  
