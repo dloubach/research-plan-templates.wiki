@@ -1,12 +1,12 @@
 # [Good] tools for daily-basis use
 
-**LaTeX**  
+## LaTeX
 It is a typesetting system for producing scientific and mathematical documents of high typographical quality.  
 LaTeX is free software under the terms of the LaTeX Project Public License (LPPL).  
 http://tug.ctan.org/info/lshort/english/lshort.pdf  
 https://www.latex-project.org/get/  
 
-**Emacs**  
+## Emacs
 An extensible, customizable, free text editor — and more  
 https://www.gnu.org/software/emacs/  
 https://www.gnu.org/software/emacs/emacs-paper.html  
@@ -30,11 +30,11 @@ Magit is an interface to the version control system Git, implemented as an Emacs
 https://magit.vc  
 
 
-**Git**  
+## Git
 Free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.  
 Book: https://git-scm.com/book/en/v2
 
 
-**JabRef**  
+## JabRef
 JabRef is an open source bibliography reference manager.  
 http://www.jabref.org/  
