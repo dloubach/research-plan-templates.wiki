@@ -1,5 +1,10 @@
 # Tips related to the art of writing papers
 
+Here it follows some [good] references to help you in the writing process.  
+[How to write for and get published in scientific journals](http://www.fapesp.br/eventos/2012/03/howtowrite/daniel.pdf)  
+[7 steps to publishing in a scientific journal](https://www.elsevier.com/connect/7-steps-to-publishing-in-a-scientific-journal)  
+[How to get published in an academic journal: top tips from editors](https://www.theguardian.com/education/2015/jan/03/how-to-get-published-in-an-academic-journal-top-tips-from-editors)
+
 ### Main journals related to the embedded systems area
 1. ACM Transactions on Reconfigurable Technology and Systems
 1. ACM Transactions on Embedded Computing Systems
@@ -15,7 +20,7 @@
 
 ### Main tools to verify journals information and rankings
 
-* Brazilian ranks verification (applicable to journals)  
+* Brazilian ranks verification (applicable to journals, _in Portuguese_)  
 _O Qualis-Periódicos é um sistema usado para classificar a produção científica dos programas de pós-graduação no que se refere aos artigos publicados em periódicos científicos._  
 [Qualis Periodics](https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/veiculoPublicacaoQualis/listaConsultaGeralPeriodicos.jsf)
 
@@ -23,3 +28,6 @@ _O Qualis-Periódicos é um sistema usado para classificar a produção científ
 Customized, citation-based research analytics tool on the Web that enables you to evaluate institutional productivity and benchmark your output.  
 [JCR](https://jcr.incites.thomsonreuters.com/)
 
+* Brazilian rank related to computer science and real-time embedded systems  (_in Portuguese_)  
+[2016](https://www.capes.gov.br/images/documentos/Qualis_periodicos_2016/Qualis_conferencia_ccomp.pdf)  
+[2012](https://www.capes.gov.br/images/stories/download/avaliacao/Comunicado_004_2012_Ciencia_da_Computacao.pdf)
