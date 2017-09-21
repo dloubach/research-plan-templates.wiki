@@ -5,7 +5,7 @@ Here it follows some [good] references to help you in the writing process.
 [7 steps to publishing in a scientific journal](https://www.elsevier.com/connect/7-steps-to-publishing-in-a-scientific-journal)  
 [How to get published in an academic journal: top tips from editors](https://www.theguardian.com/education/2015/jan/03/how-to-get-published-in-an-academic-journal-top-tips-from-editors)
 
-### Main journals related to the embedded systems area
+### Some journals related to the embedded systems area
 1. ACM Transactions on Reconfigurable Technology and Systems
 1. ACM Transactions on Embedded Computing Systems
 1. IEEE Transactions on Computers
@@ -18,7 +18,7 @@ Here it follows some [good] references to help you in the writing process.
 1. The Journal of Systems and Software
 
 
-### Main tools to verify journals information and rankings
+### Some tools to verify journals information and rankings
 
 * Brazilian ranks verification (applicable to journals, _in Portuguese_)  
 _O Qualis-Periódicos é um sistema usado para classificar a produção científica dos programas de pós-graduação no que se refere aos artigos publicados em periódicos científicos._  
