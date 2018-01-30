@@ -1,4 +1,4 @@
-# Tips related to the art of writing papers
+# Tips related to the _Art of Writing Papers_
 
 Here it follows some [good] references to help you in the writing process.  
 [How to write for and get published in scientific journals](http://www.fapesp.br/eventos/2012/03/howtowrite/daniel.pdf)  
