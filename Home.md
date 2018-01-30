@@ -1,6 +1,6 @@
 # [Good] tools for daily-basis use
 
-## LaTeX
+## LaTeX  
 It is a typesetting system for producing scientific and mathematical documents of high typographical quality.  
 LaTeX is free software under the terms of the LaTeX Project Public License (LPPL).  
 http://tug.ctan.org/info/lshort/english/lshort.pdf  
@@ -20,18 +20,21 @@ https://www.ctan.org/pkg/beamer
 An extensible, customizable, free text editor — and more  
 https://www.gnu.org/software/emacs/  
 https://www.gnu.org/software/emacs/emacs-paper.html  
+[Reference Card](https://www.gnu.org/software/emacs/refcards/pdf/refcard.pdf) :coffee:  
 
 _A couple of useful packages to use with Emacs_
 
 * **Org mode**  
 Org mode is for keeping notes, maintaining TODO lists, planning projects, and authoring documents with a fast and effective plain-text system.  
-http://orgmode.org/
+http://orgmode.org/  
+[Reference Card](https://orgmode.org/orgcard.pdf) :coffee:  
 
 * **AUCTeX**  
 AUCTeX is an extensible package for writing and formatting TeX files in GNU Emacs and XEmacs.  
-https://www.gnu.org/software/auctex/
+https://www.gnu.org/software/auctex/  
+[Reference Card (version 11.86)](https://ftp.gnu.org/gnu/auctex/11.86-extra/tex-ref.pdf) :coffee:  
 
-* **RefTeX**  
+  * **RefTeX**  
 RefTeX is a specialized package for support of labels, references, citations, and the indices in LaTeX.  
 https://www.gnu.org/software/auctex/reftex.html
 
