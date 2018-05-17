@@ -22,12 +22,12 @@ Here it follows some [good] references to help you in the writing process.
 
 * Brazilian ranks verification (applicable to journals, _in Portuguese_)  
 _O Qualis-Periódicos é um sistema usado para classificar a produção científica dos programas de pós-graduação no que se refere aos artigos publicados em periódicos científicos._  
-[Qualis Periodics](https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/veiculoPublicacaoQualis/listaConsultaGeralPeriodicos.jsf)
+» [Qualis CAPES](https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/veiculoPublicacaoQualis/listaConsultaGeralPeriodicos.jsf)
 
 * Journal Citation Reports  
 Customized, citation-based research analytics tool on the Web that enables you to evaluate institutional productivity and benchmark your output.  
-[JCR](https://jcr.incites.thomsonreuters.com/)
+» [JCR](https://jcr.incites.thomsonreuters.com/)
 
 * Brazilian rank related to computer science and real-time embedded systems  (_in Portuguese_)  
-[2016](https://www.capes.gov.br/images/documentos/Qualis_periodicos_2016/Qualis_conferencia_ccomp.pdf)  
-[2012](https://www.capes.gov.br/images/stories/download/avaliacao/Comunicado_004_2012_Ciencia_da_Computacao.pdf)
+» [Rank from 2016](https://www.capes.gov.br/images/documentos/Qualis_periodicos_2016/Qualis_conferencia_ccomp.pdf)  
+» [Rank from 2012](https://www.capes.gov.br/images/stories/download/avaliacao/Comunicado_004_2012_Ciencia_da_Computacao.pdf)
