@@ -1,9 +1,9 @@
 # Tips related to the _Art of Writing Papers_
 
 Here it follows some [good] references to help you in the writing process.  
-[How to write for and get published in scientific journals](http://www.fapesp.br/eventos/2012/03/howtowrite/daniel.pdf)  
-[7 steps to publishing in a scientific journal](https://www.elsevier.com/connect/7-steps-to-publishing-in-a-scientific-journal)  
-[How to get published in an academic journal: top tips from editors](https://www.theguardian.com/education/2015/jan/03/how-to-get-published-in-an-academic-journal-top-tips-from-editors)
+» [How to write for and get published in scientific journals](http://www.fapesp.br/eventos/2012/03/howtowrite/daniel.pdf)  
+» [7 steps to publishing in a scientific journal](https://www.elsevier.com/connect/7-steps-to-publishing-in-a-scientific-journal)  
+» [How to get published in an academic journal: top tips from editors](https://www.theguardian.com/education/2015/jan/03/how-to-get-published-in-an-academic-journal-top-tips-from-editors)
 
 ### Some journals related to the embedded systems area
 1. ACM Transactions on Reconfigurable Technology and Systems
