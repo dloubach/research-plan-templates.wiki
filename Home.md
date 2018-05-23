@@ -16,6 +16,14 @@ Basically, TeX to do nice graphics. _TikZ ist kein Zeichenprogramm_.
 A LaTeX class for producing presentations and slides.  
 https://www.ctan.org/pkg/beamer  
 
+* **BibTeX**  
+Tool and a file format which are used to describe and process lists of references.  
+http://www.bibtex.org/  
+
+  * **JabRef**  
+JabRef is an open source bibliography reference manager.  
+http://www.jabref.org/  
+
 ## Emacs
 An extensible, customizable, free text editor — and more  
 https://www.gnu.org/software/emacs/  
@@ -48,6 +56,3 @@ Free and open source distributed version control system designed to handle every
 Book: https://git-scm.com/book/en/v2
 
 
-## JabRef
-JabRef is an open source bibliography reference manager.  
-http://www.jabref.org/  
