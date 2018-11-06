@@ -11,31 +11,31 @@ Here it follows some [good] references to help you in the writing process.\\
 
 
 ** Some journals related to the embedded systems area
-|---------------------------------------------------------------------------------------+----------+----------|
-| Journal                                                                               | Rank (*) | JIF (**) |
-|---------------------------------------------------------------------------------------+----------+----------|
-| ACM Transactions on Reconfigurable Technology and Systems (TRETS)                     | B1       |    1.409 |
-| ACM Transactions on Embedded Computing Systems (TECS)                                 | B1       |    1.250 |
-| IEEE Transactions on Computers (TC)                                                   | A1       |    2.916 |
-| ACM Transactions on Design Automation of Electronic Systems (TODAES)                  | B1       |    0.850 |
-| IEEE Transactions on Very Large Scale Integration (VLSI) Systems                      | A1       |    1.698 |
-| Computer (Long Beach, Calif. Print)                                                   | A1       |    1.755 |
-| Computers & Electrical Engineering                                                    | B1       |    1.570 |
-| Parallel Computing                                                                    | A2       |    1.362 |
-| Software and Systems Modeling                                                         | B1       |    1.654 |
-| The Journal of Systems and Software                                                   | A2       |    2.444 |
-| IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCADS) | A1       |    1.942 |
-| Software and Systems Modeling (SoSyM)                                                 | B1       |    1.654 |
-| IET Computers & Digital Techniques                                                    | B1       |    0.515 |
-| Design Automation for Embedded Systems                                                | B1       |    0.516 |
-| Microprocessors and Microsystems: Embedded Hardware Design (MICPRO)                   | B1       |    1.025 |
-|---------------------------------------------------------------------------------------+----------+----------|
-(*) according to Brazilian CAPES rank in the area of computer science, from
-2013-2016 period; (**) journal impact factor according to JCR
+|---------------------------------------------------------------------------------------+----------+---------|
+| Journal                                                                               | Rank (a) | JIF (b) |
+|---------------------------------------------------------------------------------------+----------+---------|
+| ACM Transactions on Reconfigurable Technology and Systems (TRETS)                     | B1       |   1.409 |
+| ACM Transactions on Embedded Computing Systems (TECS)                                 | B1       |   1.250 |
+| IEEE Transactions on Computers (TC)                                                   | A1       |   2.916 |
+| ACM Transactions on Design Automation of Electronic Systems (TODAES)                  | B1       |   0.850 |
+| IEEE Transactions on Very Large Scale Integration (VLSI) Systems                      | A1       |   1.698 |
+| Computer (Long Beach, Calif. Print)                                                   | A1       |   1.755 |
+| Computers & Electrical Engineering                                                    | B1       |   1.570 |
+| Parallel Computing                                                                    | A2       |   1.362 |
+| Software and Systems Modeling                                                         | B1       |   1.654 |
+| The Journal of Systems and Software                                                   | A2       |   2.444 |
+| IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCADS) | A1       |   1.942 |
+| Software and Systems Modeling (SoSyM)                                                 | B1       |   1.654 |
+| IET Computers & Digital Techniques                                                    | B1       |   0.515 |
+| Design Automation for Embedded Systems                                                | B1       |   0.516 |
+| Microprocessors and Microsystems: Embedded Hardware Design (MICPRO)                   | B1       |   1.025 |
+|---------------------------------------------------------------------------------------+----------+---------|
+(a) according to Brazilian CAPES rank in the area of computer science, from
+2013-2016 period; (b) journal impact factor according to JCR
 
 ** Some conferences/workshops related to the embedded systems area, reconfigurable computing, real-time systems, and electronic design automation
 |------------------------------------------------------------------------------------------------------+----------------+-----------|
-| Conference                                                                                           | Usual deadline | Rank(*)   |
+| Conference                                                                                           | Usual deadline | Rank (c)  |
 |------------------------------------------------------------------------------------------------------+----------------+-----------|
 | Design, Automation and Test in Europe (DATE)                                                         | September      | A1        |
 | International conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS)             | March/April    | A2        |
@@ -61,7 +61,7 @@ Here it follows some [good] references to help you in the writing process.\\
 | ACM SIGPLAN/SIGBED Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)        | February       | B2        |
 | IEEE International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)   | April          | B1        |
 |------------------------------------------------------------------------------------------------------+----------------+-----------|
-(*) according to Brazilian CAPES rank, from 2016 or otherwise indicated
+(c) according to Brazilian CAPES rank, from 2016 or otherwise the year is indicated
 
 
 ** Tools to verify journals information and rankings
