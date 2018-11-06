@@ -18,9 +18,9 @@ Here it follows some [good] references to help you in the writing process.
 1. The Journal of Systems and Software
 
 
-### Some tools to verify journals information and rankings
+### Tools to verify journals information and rankings
 
-* Brazilian ranks verification (applicable to journals, _in Portuguese_)  
+* Brazilian rank verification (applicable to journals, _in Portuguese_)  
 _O Qualis-Periódicos é um sistema usado para classificar a produção científica dos programas de pós-graduação no que se refere aos artigos publicados em periódicos científicos._  
 » [Qualis CAPES](https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/veiculoPublicacaoQualis/listaConsultaGeralPeriodicos.jsf)
 
