@@ -6,16 +6,21 @@ Here it follows some [good] references to help you in the writing process.
 » [How to get published in an academic journal: top tips from editors](https://www.theguardian.com/education/2015/jan/03/how-to-get-published-in-an-academic-journal-top-tips-from-editors)
 
 ### Some journals related to the embedded systems area
-1. ACM Transactions on Reconfigurable Technology and Systems
-1. ACM Transactions on Embedded Computing Systems
-1. IEEE Transactions on Computers
-1. ACM Transactions on Design Automation of Electronic Systems
+1. ACM Transactions on Reconfigurable Technology and Systems (TRETS)
+1. ACM Transactions on Embedded Computing Systems (TECS)
+1. IEEE Transactions on Computers (TC)
+1. ACM Transactions on Design Automation of Electronic Systems (TODAES)
 1. IEEE Transactions on Very Large Scale Integration (VLSI) Systems
 1. Computer (Long Beach, Calif. Print)
 1. Computers & Electrical Engineering
 1. Parallel Computing
 1. Software and Systems Modeling
 1. The Journal of Systems and Software
+1. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCADS)
+1. Software and Systems Modeling (SoSyM)
+1. IET Computers & Digital Techniques
+1. Design Automation for Embedded Systems
+1. Microprocessors and Microsystems: Embedded Hardware Design (MICPRO)
 
 
 ### Tools to verify journals information and rankings
