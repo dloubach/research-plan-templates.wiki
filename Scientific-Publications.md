@@ -23,7 +23,7 @@ Here it follows some [good] references to help you in the writing process.
 1. Microprocessors and Microsystems: Embedded Hardware Design (MICPRO)
 
 
-### Some conferences/workshops related to the embedded systems area, reconfigurable computing, and real time systems
+### Some conferences/workshops related to the embedded systems area, reconfigurable computing, real-time systems, and electronic design automation
 
 | Conference                                                                                           | Usual deadline |
 |------------------------------------------------------------------------------------------------------|----------------|
