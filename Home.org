@@ -1,7 +1,8 @@
 * [Good] tools for daily-basis use
 
 ** LaTeX
-   It is a typesetting system for producing scientific and mathematical documents of high typographical quality.\\
+   It is a typesetting system for producing scientific and mathematical
+   documents of high typographical quality. \\
    LaTeX is free software under the terms of the LaTeX Project Public License (LPPL).
 
    Some useful links:
@@ -31,7 +32,7 @@
        [[http://www.jabref.org/]]
 
 ** Emacs
-   An extensible, customisable, free text editor — and more\\ 
+   An extensible, customisable, free text editor — and more \\
    [[https://www.gnu.org/software/emacs/]]
 
    [[https://www.gnu.org/software/emacs/emacs-paper.html]]
@@ -40,32 +41,37 @@
 
    A couple of useful packages to use with Emacs:
 
-   - *Org mode*\\
-     Org mode is for keeping notes, maintaining TODO lists, planning projects, and authoring documents with a fast and effective plain-text system.
+   - *Org mode* \\
+     Org mode is for keeping notes, maintaining TODO lists, planning projects,
+     and authoring documents with a fast and effective plain-text system.
 
      [[http://orgmode.org/]]
 
      [[https://orgmode.org/orgcard.pdf][Reference Card]] :coffee:
 
 
-   - *AUCTeX*\\
-     AUCTeX is an extensible package for writing and formatting TeX files in GNU Emacs and XEmacs.
+   - *AUCTeX* \\
+     AUCTeX is an extensible package for writing and formatting TeX files in GNU
+     Emacs and XEmacs.
 
      [[https://www.gnu.org/software/auctex/]]
 
      [[https://ftp.gnu.org/gnu/auctex/11.86-extra/tex-ref.pdf][Reference Card (version 11.86)]] :coffee:
 
-     - *RefTeX*\\
-       RefTeX is a specialised package for support of labels, references, citations, and the indices in LaTeX.
+     - *RefTeX* \\
+       RefTeX is a specialised package for support of labels, references,
+       citations, and the indices in LaTeX.
 
        [[https://www.gnu.org/software/auctex/reftex.html]]
 
 
-   - *Magit*\\
-     Magit is an interface to the version control system Git, implemented as an Emacs package.
+   - *Magit* \\
+     Magit is an interface to the version control system Git, implemented as an
+     Emacs package.
 
      [[https://magit.vc]]
 
 ** Git
-   Free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.\\
+   Free and open source distributed version control system designed to handle
+   everything from small to very large projects with speed and efficiency. \\
    Book: [[https://git-scm.com/book/en/v2]]
