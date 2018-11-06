@@ -29,6 +29,7 @@ Here it follows some [good] references to help you in the writing process.
 |------------------------------------------------------------------------------------------------------|----------------|
 | Design, Automation and Test in Europe (DATE)                                                         | September      |
 | International Conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS)             | March/April    |
+| International Conference on Embedded Software (EMSOFT)                                               | March          |
 | Design Automation Conference (DAC)                                                                   | November       |
 | Asia and South Pacific Design Automation Conference (ASP-DAC)                                        | July           |
 | Euromicro Conference on Real-Time Systems (ECRTS)                                                    | February       |
@@ -46,6 +47,9 @@ Here it follows some [good] references to help you in the writing process.
 | International Conference on Reconfigurable Computing and FPGAs (ReConFig)                            | August         |
 | ACM SIGPLAN International Conference on Functional Programming (ICFP)                                |                |
 | ACM The Haskell Symposium                                                                            |                |
+| International Conference on High'Performance and Embedded Architectures and Compilers (HiPEAC)       |                |
+| ACM SIGPLAN/SIGBED Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)        | February       |
+| IEEE International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)   | April          |
 
 
 ### Tools to verify journals information and rankings
