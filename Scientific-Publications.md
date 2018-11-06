@@ -23,6 +23,31 @@ Here it follows some [good] references to help you in the writing process.
 1. Microprocessors and Microsystems: Embedded Hardware Design (MICPRO)
 
 
+### Some conferences/workshops related to the embedded systems area, reconfigurable computing, and real time systems
+
+| Conference                                                                                           | Usual deadline |
+|------------------------------------------------------------------------------------------------------|----------------|
+| Design, Automation and Test in Europe (DATE)                                                         | September      |
+| International Conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS)             | March/April    |
+| Design Automation Conference (DAC)                                                                   | November       |
+| Asia and South Pacific Design Automation Conference (ASP-DAC)                                        | July           |
+| Euromicro Conference on Real-Time Systems (ECRTS)                                                    | February       |
+| IEEE Real-Time Systems Symposium (RTSS)                                                              | May            |
+| IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS)                             | October        |
+| Formal Methods in Computer-Aided Design (FMCAD)                                                      | May            |
+| ACM-IEEE International Conference on Formal Methods and Models for System Design (MEMOCODE)          | May            |
+| Forum on specification & Design Languages (FDL)                                                      | April          |
+| International Workshop on Software and Compilers for Embedded Systems (SCOPES)                       | February       |
+| Euromicro Conference on Digital System Design (DSD)                                                  | April          |
+| International Conference On Computer Aided Design (ICCAD)                                            |                |
+| International Conference on Embedded Computer Systems: Architecture, Modeling and Simulation (SAMOS) | March          |
+| International Conference on Field-Programmable Logic and Applications (FPL)                          | March          |
+| International Symposium on Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC)            | April          |
+| International Conference on Reconfigurable Computing and FPGAs (ReConFig)                            | August         |
+| ACM SIGPLAN International Conference on Functional Programming (ICFP)                                |                |
+| ACM The Haskell Symposium                                                                            |                |
+
+
 ### Tools to verify journals information and rankings
 
 * Brazilian rank verification (applicable to journals, _in Portuguese_)  
