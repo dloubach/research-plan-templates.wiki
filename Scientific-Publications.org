@@ -16,7 +16,7 @@ Here it follows some [good] references to help you in the writing process.\\
 |---------------------------------------------------------------------------------------+----------+---------|
 | [[http://trets.acm.org/][ACM Transactions on Reconfigurable Technology and Systems (TRETS)]]                     | B1       |   1.409 |
 | [[http://tecs.acm.org/][ACM Transactions on Embedded Computing Systems (TECS)]]                                 | B1       |   1.250 |
-| [[IEEE Transactions on Computers (TC)][IEEE Transactions on Computers (TC)]]                                                   | A1       |   2.916 |
+| [[https://www.computer.org/web/tc][IEEE Transactions on Computers (TC)]]                                                   | A1       |   2.916 |
 | [[IEEE Transactions on Computers (TC)][ACM Transactions on Design Automation of Electronic Systems (TODAES)]]                  | B1       |   0.850 |
 | [[IEEE Transactions on Very Large Scale Integration (VLSI) Systems][IEEE Transactions on Very Large Scale Integration (VLSI) Systems]]                      | A1       |   1.698 |
 | [[http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=2][Computer (Long Beach, Calif. Print)]]                                                   | A1       |   1.755 |
