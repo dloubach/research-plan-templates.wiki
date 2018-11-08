@@ -30,7 +30,8 @@ Here it follows some [good] references to help you in the writing process.\\
 | [[http://www.journals.elsevier.com/microprocessors-and-microsystems][Microprocessors and Microsystems: Embedded Hardware Design (MICPRO)]]                   | B1       |   1.025 |
 |---------------------------------------------------------------------------------------+----------+---------|
 (a) according to Brazilian CAPES rank in the area of computer science, from
-2013-2016 period; (b) journal impact factor according to JCR
+2013-2016 period; (b) journal impact factor according to [[https://jcr.incites.thomsonreuters.com/][JCR]]
+
 
 ** Some conferences/workshops related to the embedded systems area, reconfigurable computing, real-time systems, and electronic design automation
 |------------------------------------------------------------------------------------------------------+----------------+-----------|
@@ -59,6 +60,7 @@ Here it follows some [good] references to help you in the writing process.\\
 | [[https://www.hipeac.net/][International Conference on High'Performance and Embedded Architectures and Compilers (HiPEAC)]]       |                | B2 (2012) |
 | [[https://conf.researchr.org/home/LCTES-2018][ACM SIGPLAN/SIGBED Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)]]        | February       | B2        |
 | [[http://sites.ieee.org/tcrts/2018/03/13/1335/][IEEE International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)]]   | April          | B1        |
+| [[http://www.petrinets2019.de/call-for-papers-acsd-2019/][International Conference on Application of Concurrency to System Design (ACSD)]]                       | January        | B1 (2012) |
 |------------------------------------------------------------------------------------------------------+----------------+-----------|
 (c) according to Brazilian CAPES rank, from 2016 or otherwise the year is indicated
 
