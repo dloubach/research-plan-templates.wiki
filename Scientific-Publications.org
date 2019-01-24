@@ -53,7 +53,7 @@ Here it follows some [good] references to help you in the writing process.\\
 | [[https://iccad.com/][International Conference On Computer Aided Design (ICCAD)]]                                            |                | A1        |
 | [[http://samos-conference.com/][International Conference on Embedded Computer Systems: Architecture, Modeling and Simulation (SAMOS)]] | March          | B2        |
 | [[https://fpl2018.org/][International Conference on Field-Programmable Logic and Applications (FPL)]]                          | March          | A2        |
-| [[https://recosoc-2018.sciencesconf.org/][International Symposium on Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC)]]            | April          | B1        |
+| [[https://www.recosoc.org/][International Symposium on Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC)]]            | April          | B1        |
 | [[http://www.reconfig.org/][International Conference on Reconfigurable Computing and FPGAs (ReConFig)]]                            | August         | B1        |
 | [[https://icfpconference.org/][ACM SIGPLAN International Conference on Functional Programming (ICFP)]]                                |                | A2 (2012) |
 | [[https://icfp18.sigplan.org/track/haskellsymp-2018-papers][The ACM SIGPLAN Haskell Symposium]]                                                                    | March          | B1 (2012) |
