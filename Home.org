@@ -14,7 +14,7 @@
    - *PGF/TikZ* \\
      Basically, TeX to do nice graphics. /TikZ ist kein Zeichenprogramm/.
 
-     [[http://repositorios.cpai.unb.br/ctan/graphics/pgf/base/doc/pgfmanual.pdf][Manual]]
+     [[https://www.ctan.org/pkg/pgf][Manual]]
 
    - *Beamer* \\
      A LaTeX class for producing presentations and slides.
