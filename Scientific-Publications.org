@@ -37,7 +37,7 @@ Here it follows some [good] references to help you in the writing process.\\
 |------------------------------------------------------------------------------------------------------+----------------+-----------|
 | Conference                                                                                           | Usual deadline | Rank (c)  |
 |------------------------------------------------------------------------------------------------------+----------------+-----------|
-| [[https://conf.researchr.org/home/LCTES-2019][Languages, Compilers, Tools and Theory of Embedded Systems (LCTES)]]                                                         | March      | B2        |
+| [[https://conf.researchr.org/home/LCTES-2019][Languages, Compilers, Tools and Theory of Embedded Systems (LCTES)]]                                   | March          | B2        |
 | [[https://www.date-conference.com/][Design, Automation and Test in Europe (DATE)]]                                                         | September      | A1        |
 | [[https://www.esweek.org/][International conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS)]]             | March/April    | A2        |
 | [[https://www.esweek.org/emsoft/about][International Conference on Embedded Software (EMSOFT)]]                                               | March          | A2        |
@@ -62,6 +62,8 @@ Here it follows some [good] references to help you in the writing process.\\
 | [[https://conf.researchr.org/home/LCTES-2018][ACM SIGPLAN/SIGBED Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)]]        | February       | B2        |
 | [[http://sites.ieee.org/tcrts/2018/03/13/1335/][IEEE International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)]]   | April          | B1        |
 | [[http://www.petrinets2019.de/call-for-papers-acsd-2019/][International Conference on Application of Concurrency to System Design (ACSD)]]                       | January        | B1 (2012) |
+| [[https://www.sigapp.org/sac/sac2020/][ACM Symposium on Applied Computing (SAC)]]                                                             | September      | A1        |
+| [[https://sites.google.com/site/acmracs2018/][ACM Research in Adaptive and Convergent Systems (RACS)]]                                               | May            | B2        |
 |------------------------------------------------------------------------------------------------------+----------------+-----------|
 (c) according to Brazilian CAPES rank, from 2016 or otherwise the year is indicated
 
