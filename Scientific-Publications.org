@@ -68,16 +68,19 @@ Here it follows some [good] references to help you in the writing process.\\
 
 ** Tools to verify journals information and rankings
 
+*** Journal Citation Reports  
+    Customised, citation-based research analytics tool on the Web that enables
+    you to evaluate institutional productivity and benchmark your output. \\
+    » [[https://jcr.incites.thomsonreuters.com/][JCR]]
+
+
 *** Brazilian rank verification (applicable to journals, /in Portuguese/)  
     The "Qualis CAPES" is a system used to rank the scientific production of the
     graduate programs regarding the published manuscripts in a scientific
     periodic. \\
     » [[https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/veiculoPublicacaoQualis/listaConsultaGeralPeriodicos.jsf][Qualis CAPES]]
 
-*** Journal Citation Reports  
-    Customised, citation-based research analytics tool on the Web that enables
-    you to evaluate institutional productivity and benchmark your output. \\
-    » [[https://jcr.incites.thomsonreuters.com/][JCR]]
+    » [[http://qualis.ic.ufmt.br/][Instituto de Computação da UFMT - Qualis CAPES (compiled information)]]
 
 *** Brazilian rank related to computer science and real-time embedded systems  (/in Portuguese/)  
 » [[https://www.capes.gov.br/images/documentos/Qualis_periodicos_2016/Qualis_conferencia_ccomp.pdf][Rank from 2016]]
