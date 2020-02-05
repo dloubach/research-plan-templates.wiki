@@ -37,7 +37,6 @@ Here it follows some [good] references to help you in the writing process.\\
 |------------------------------------------------------------------------------------------------------+----------------+-----------|
 | Conference                                                                                           | Usual deadline | Rank (c)  |
 |------------------------------------------------------------------------------------------------------+----------------+-----------|
-| [[https://conf.researchr.org/home/LCTES-2019][Languages, Compilers, Tools and Theory of Embedded Systems (LCTES)]]                                   | March          | B2        |
 | [[https://www.date-conference.com/][Design, Automation and Test in Europe (DATE)]]                                                         | September      | A1        |
 | [[https://www.esweek.org/][International conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS)]]             | March/April    | A2        |
 | [[https://www.esweek.org/emsoft/about][International Conference on Embedded Software (EMSOFT)]]                                               | March          | A2        |
