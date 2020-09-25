@@ -11,60 +11,61 @@ Here it follows some [good] references to help you in the writing process.\\
 
 
 ** Some journals related to the embedded systems area
-|---------------------------------------------------------------------------------------+----------+---------|
-| Journal                                                                               | Rank (a) | JIF (b) |
-|---------------------------------------------------------------------------------------+----------+---------|
-| [[http://trets.acm.org/][ACM Transactions on Reconfigurable Technology and Systems (TRETS)]]                     | B1       |   1.409 |
-| [[http://tecs.acm.org/][ACM Transactions on Embedded Computing Systems (TECS)]]                                 | B1       |   1.250 |
-| [[https://www.computer.org/web/tc][IEEE Transactions on Computers (TC)]]                                                   | A1       |   2.916 |
-| [[http://todaes.acm.org/][ACM Transactions on Design Automation of Electronic Systems (TODAES)]]                  | B1       |   0.850 |
-| [[http://tvlsi.egr.duke.edu/][IEEE Transactions on Very Large Scale Integration (VLSI) Systems]]                      | A1       |   1.698 |
-| [[http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=2][Computer (Long Beach, Calif. Print)]]                                                   | A1       |   1.755 |
-| [[http://www.journals.elsevier.com/computers-and-electrical-engineering][Computers & Electrical Engineering]]                                                    | B1       |   1.570 |
-| [[http://www.journals.elsevier.com/parallel-computing][Parallel Computing]]                                                                    | A2       |   1.362 |
-| [[http://www.sosym.org/][Software and Systems Modeling (SoSyM)]]                                                 | B1       |   1.654 |
-| [[http://www.journals.elsevier.com/journal-of-systems-and-software][The Journal of Systems and Software]]                                                   | A2       |   2.444 |
-| [[http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=43][IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCADS)]] | A1       |   1.942 |
-| [[http://digital-library.theiet.org/content/journals/iet-cdt][IET Computers & Digital Techniques]]                                                    | B1       |   0.515 |
-| [[https://link.springer.com/journal/10617][Design Automation for Embedded Systems]]                                                | B1       |   0.516 |
-| [[http://www.journals.elsevier.com/microprocessors-and-microsystems][Microprocessors and Microsystems: Embedded Hardware Design (MICPRO)]]                   | B1       |   1.025 |
-|---------------------------------------------------------------------------------------+----------+---------|
+|---------------------------------------------------------------------------------------+----------+---------+------------|
+| Journal                                                                               | Rank (a) | JIF (b) | Scopus (c) |
+|---------------------------------------------------------------------------------------+----------+---------+------------|
+| [[http://trets.acm.org/][ACM Transactions on Reconfigurable Technology and Systems (TRETS)]]                     | B1       |   1.125 |         66 |
+| [[http://tecs.acm.org/][ACM Transactions on Embedded Computing Systems (TECS)]]                                 | B1       |   1.530 |         62 |
+| [[https://www.computer.org/web/tc][IEEE Transactions on Computers (TC)]]                                                   | A1       |   2.711 |         93 |
+| [[http://todaes.acm.org/][ACM Transactions on Design Automation of Electronic Systems (TODAES)]]                  | B1       |   0.852 |         54 |
+| [[http://tvlsi.egr.duke.edu/][IEEE Transactions on Very Large Scale Integration (VLSI) Systems]]                      | A1       |   2.037 |         77 |
+| [[http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=2][Computer (Long Beach, Calif. Print)]]                                                   | A1       |   1.077 |         -- |
+| [[http://www.journals.elsevier.com/computers-and-electrical-engineering][Computers & Electrical Engineering]]                                                    | B1       |   2.663 |         85 |
+| [[http://www.journals.elsevier.com/parallel-computing][Parallel Computing]]                                                                    | A2       |   1.119 |         57 |
+| [[http://www.sosym.org/][Software and Systems Modeling (SoSyM)]]                                                 | B1       |   1.654 |         85 |
+| [[http://www.journals.elsevier.com/journal-of-systems-and-software][The Journal of Systems and Software]]                                                   | A2       |   2.450 |         90 |
+| [[http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=43][IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCADS)]] | A1       |   2.168 |         79 |
+| [[http://digital-library.theiet.org/content/journals/iet-cdt][IET Computers & Digital Techniques]]                                                    | B1       |   0.803 |         41 |
+| [[https://link.springer.com/journal/10617][Design Automation for Embedded Systems]]                                                | B1       |   2.767 |         56 |
+| [[http://www.journals.elsevier.com/microprocessors-and-microsystems][Microprocessors and Microsystems: Embedded Hardware Design (MICPRO)]]                   | B1       |   1.161 |         59 |
+|---------------------------------------------------------------------------------------+----------+---------+------------|
 (a) according to Brazilian CAPES rank in the area of computer science, from
-2013-2016 period; (b) journal impact factor according to [[https://jcr.incites.thomsonreuters.com/][JCR]]
+2013-2016 period; (b) 2019 journal impact factor according to [[https://jcr.incites.thomsonreuters.com/][JCR]]; (c) 2019
+Scopus percentile
 
 
 ** Some conferences/workshops related to the embedded systems area, reconfigurable computing, real-time systems, and electronic design automation
-|------------------------------------------------------------------------------------------------------+----------------+-----------|
-| Conference                                                                                           | Usual deadline | Rank (c)  |
-|------------------------------------------------------------------------------------------------------+----------------+-----------|
-| [[https://www.date-conference.com/][Design, Automation and Test in Europe (DATE)]]                                                         | September      | A1        |
-| [[https://www.esweek.org/][International conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS)]]             | March/April    | A2        |
-| [[https://www.esweek.org/emsoft/about][International Conference on Embedded Software (EMSOFT)]]                                               | March          | A2        |
-| [[https://www.dac.com/][Design Automation Conference (DAC)]]                                                                   | November       | A1        |
-| [[http://www.aspdac.com/][Asia and South Pacific Design Automation Conference (ASP-DAC)]]                                        | July           | A2 (2012) |
-| [[https://www.ecrts.org/][Euromicro Conference on Real-Time Systems (ECRTS)]]                                                    | February       | A1        |
-| [[http://rtss.org/][IEEE Real-Time Systems Symposium (RTSS)]]                                                              | May            | A2        |
-| [[http://rtas.org/][IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS)]]                             | October        | A2 (2012) |
-| [[https://www.cs.utexas.edu/~hunt/fmcad/][Formal Methods in Computer-Aided Design (FMCAD)]]                                                      | May            | A2        |
-| [[http://memocode.irisa.fr/][ACM-IEEE International Conference on Formal Methods and Models for System Design (MEMOCODE)]]          | May            |           |
-| [[http://www.fdl-conference.org/][Forum on specification & Design Languages (FDL)]]                                                      | April          | B2        |
-| [[https://www.scopesconf.org/][International Workshop on Software and Compilers for Embedded Systems (SCOPES)]]                       | February       | B2 (2012) |
-| [[http://dsd-seaa2018.fit.cvut.cz/main/][Euromicro Conference on Digital System Design (DSD)]]                                                  | April          | B1        |
-| [[https://iccad.com/][International Conference On Computer Aided Design (ICCAD)]]                                            |                | A1        |
-| [[http://samos-conference.com/][International Conference on Embedded Computer Systems: Architecture, Modeling and Simulation (SAMOS)]] | March          | B2        |
-| [[https://fpl2018.org/][International Conference on Field-Programmable Logic and Applications (FPL)]]                          | March          | A2        |
-| [[https://www.recosoc.org/][International Symposium on Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC)]]            | April          | B1        |
-| [[http://www.reconfig.org/][International Conference on Reconfigurable Computing and FPGAs (ReConFig)]]                            | August         | B1        |
-| [[https://icfpconference.org/][ACM SIGPLAN International Conference on Functional Programming (ICFP)]]                                |                | A2 (2012) |
-| [[https://icfp18.sigplan.org/track/haskellsymp-2018-papers][The ACM SIGPLAN Haskell Symposium]]                                                                    | March          | B1 (2012) |
-| [[https://www.hipeac.net/][International Conference on High'Performance and Embedded Architectures and Compilers (HiPEAC)]]       |                | B2 (2012) |
-| [[https://conf.researchr.org/home/LCTES-2018][ACM SIGPLAN/SIGBED Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)]]        | February       | B2        |
-| [[http://sites.ieee.org/tcrts/2018/03/13/1335/][IEEE International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)]]   | April          | B1        |
-| [[http://www.petrinets2019.de/call-for-papers-acsd-2019/][International Conference on Application of Concurrency to System Design (ACSD)]]                       | January        | B1 (2012) |
-| [[https://www.sigapp.org/sac/sac2020/][ACM Symposium on Applied Computing (SAC)]]                                                             | September      | A1        |
-| [[https://sites.google.com/site/acmracs2018/][ACM Research in Adaptive and Convergent Systems (RACS)]]                                               | May            | B2        |
-|------------------------------------------------------------------------------------------------------+----------------+-----------|
-(c) according to Brazilian CAPES rank, from 2016 or otherwise the year is indicated
+|------------------------------------------------------------------------------------------------------+----------------+----------|
+| Conference                                                                                           | Usual deadline | Rank (c) |
+|------------------------------------------------------------------------------------------------------+----------------+----------|
+| [[https://www.date-conference.com/][Design, Automation and Test in Europe (DATE)]]                                                         | September      | A1       |
+| [[https://www.esweek.org/][International conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS)]]             | March/April    | A2       |
+| [[https://www.esweek.org/emsoft/about][International Conference on Embedded Software (EMSOFT)]]                                               | March          |          |
+| [[https://www.dac.com/][Design Automation Conference (DAC)]]                                                                   | November       | A1       |
+| [[http://www.aspdac.com/][Asia and South Pacific Design Automation Conference (ASP-DAC)]]                                        | July           |          |
+| [[https://www.ecrts.org/][Euromicro Conference on Real-Time Systems (ECRTS)]]                                                    | February       | A1       |
+| [[http://rtss.org/][IEEE Real-Time Systems Symposium (RTSS)]]                                                              | May            | A2       |
+| [[http://rtas.org/][IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS)]]                             | October        |          |
+| [[https://www.cs.utexas.edu/~hunt/fmcad/][Formal Methods in Computer-Aided Design (FMCAD)]]                                                      | May            | A2       |
+| [[http://memocode.irisa.fr/][ACM-IEEE International Conference on Formal Methods and Models for System Design (MEMOCODE)]]          | May            |          |
+| [[http://www.fdl-conference.org/][Forum on specification & Design Languages (FDL)]]                                                      | April          | B2       |
+| [[https://www.scopesconf.org/][International Workshop on Software and Compilers for Embedded Systems (SCOPES)]]                       | February       |          |
+| [[http://dsd-seaa2018.fit.cvut.cz/main/][Euromicro Conference on Digital System Design (DSD)]]                                                  | April          | B1       |
+| [[https://iccad.com/][International Conference On Computer Aided Design (ICCAD)]]                                            |                | A1       |
+| [[http://samos-conference.com/][International Conference on Embedded Computer Systems: Architecture, Modeling and Simulation (SAMOS)]] | March          | B1       |
+| [[https://fpl2018.org/][International Conference on Field-Programmable Logic and Applications (FPL)]]                          | March          | A2       |
+| [[https://www.recosoc.org/][International Symposium on Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC)]]            | April          | B1       |
+| [[http://www.reconfig.org/][International Conference on Reconfigurable Computing and FPGAs (ReConFig)]]                            | August         | B1       |
+| [[https://icfpconference.org/][ACM SIGPLAN International Conference on Functional Programming (ICFP)]]                                |                |          |
+| [[https://icfp18.sigplan.org/track/haskellsymp-2018-papers][The ACM SIGPLAN Haskell Symposium]]                                                                    | March          | B4       |
+| [[https://www.hipeac.net/][International Conference on High Performance and Embedded Architectures and Compilers (HiPEAC)]]       |                |          |
+| [[https://conf.researchr.org/home/LCTES-2018][ACM SIGPLAN/SIGBED Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)]]        | February       | B2       |
+| [[http://sites.ieee.org/tcrts/2018/03/13/1335/][IEEE International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)]]   | April          | B1       |
+| [[http://www.petrinets2019.de/call-for-papers-acsd-2019/][International Conference on Application of Concurrency to System Design (ACSD)]]                       | January        |          |
+| [[https://www.sigapp.org/sac/sac2020/][ACM Symposium on Applied Computing (SAC)]]                                                             | September      | A1       |
+| [[https://sites.google.com/site/acmracs2018/][ACM Research in Adaptive and Convergent Systems (RACS)]]                                               | May            | B2       |
+|------------------------------------------------------------------------------------------------------+----------------+----------|
+(c) according to Brazilian CAPES rank, from 2019
 
 
 ** Tools to verify journals information and rankings
@@ -82,6 +83,10 @@ Here it follows some [good] references to help you in the writing process.\\
     » [[https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/veiculoPublicacaoQualis/listaConsultaGeralPeriodicos.jsf][Qualis CAPES]]
 
     » [[http://qualis.ic.ufmt.br/][Instituto de Computação da UFMT - Qualis CAPES (compiled information)]]
+
+*** Scopus
+    Related to CiteSocre. \\
+    » [[https://www.scopus.com/sources][Scopus]]
 
 *** Brazilian rank related to computer science and real-time embedded systems  (/in Portuguese/)  
 » [[https://www.capes.gov.br/images/documentos/Qualis_periodicos_2016/Qualis_conferencia_ccomp.pdf][Rank from 2016]]
