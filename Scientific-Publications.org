@@ -14,6 +14,7 @@ Here it follows some [good] references to help you in the writing process.\\
 |---------------------------------------------------------------------------------------+----------+---------+------------|
 | Journal                                                                               | Rank (a) | JIF (b) | Scopus (c) |
 |---------------------------------------------------------------------------------------+----------+---------+------------|
+| [[https://ieeeaccess.ieee.org/][IEEE Access]]                                                                           | B3       |   3.745 |         84 |
 | [[http://trets.acm.org/][ACM Transactions on Reconfigurable Technology and Systems (TRETS)]]                     | B1       |   1.125 |         66 |
 | [[http://tecs.acm.org/][ACM Transactions on Embedded Computing Systems (TECS)]]                                 | B1       |   1.530 |         62 |
 | [[https://www.computer.org/web/tc][IEEE Transactions on Computers (TC)]]                                                   | A1       |   2.711 |         93 |
