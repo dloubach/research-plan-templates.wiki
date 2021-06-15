@@ -29,8 +29,8 @@ Here it follows some [good] references to help you in the writing process.\\
 | [[http://digital-library.theiet.org/content/journals/iet-cdt][IET Computers & Digital Techniques]]                                                    | B1       |   0.803 |         41 |
 | [[https://link.springer.com/journal/10617][Design Automation for Embedded Systems]]                                                | B1       |   2.767 |         72 |
 | [[http://www.journals.elsevier.com/microprocessors-and-microsystems][Microprocessors and Microsystems (MICPRO)]]                                             | B1       |   1.161 |         54 |
-| [[https://www.mdpi.com/journal/information][Information]]                                                                           | B2       |      -- |         54 |
-| [[https://www.inderscience.com/jhome.php?jcode=ijes][International Journal of Embedded Systems]]                                             | B2       |      -- |         17 |
+| [[https://www.mdpi.com/journal/information][Information]]                                                                           | B2       |         |         54 |
+| [[https://www.inderscience.com/jhome.php?jcode=ijes][International Journal of Embedded Systems]]                                             | B2       |         |         17 |
 |---------------------------------------------------------------------------------------+----------+---------+------------|
 (a) according to Brazilian CAPES rank in the area of computer science, from
 2013-2016 period; (b) 2019 journal impact factor according to [[https://jcr.incites.thomsonreuters.com/][JCR]]; (c) 2020
@@ -39,10 +39,10 @@ Scopus percentile
 
 ** Some conferences/workshops related to the embedded systems area, reconfigurable computing, real-time systems, and electronic design automation
 |------------------------------------------------------------------------------------------------------+----------------+----------|
-| Conference                                                                                           | Usual deadline | Rank (c) |
+| Conference                                                                                           | Usual deadline | Rank (a) |
 |------------------------------------------------------------------------------------------------------+----------------+----------|
 | [[https://www.date-conference.com/][Design, Automation and Test in Europe (DATE)]]                                                         | September      | A1       |
-| [[https://www.esweek.org/][International conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS)]]             | March/April    | A2       |
+| [[https://www.esweek.org/][International Conference on Hardware/Software Codesign and System Synthesis (CODES+ISSS)]]             | March/April    | A2       |
 | [[https://www.esweek.org/emsoft/about][International Conference on Embedded Software (EMSOFT)]]                                               | March          |          |
 | [[https://www.dac.com/][Design Automation Conference (DAC)]]                                                                   | November       | A1       |
 | [[http://www.aspdac.com/][Asia and South Pacific Design Automation Conference (ASP-DAC)]]                                        | July           |          |
@@ -51,7 +51,7 @@ Scopus percentile
 | [[http://rtas.org/][IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS)]]                             | October        |          |
 | [[https://www.cs.utexas.edu/~hunt/fmcad/][Formal Methods in Computer-Aided Design (FMCAD)]]                                                      | May            | A2       |
 | [[http://memocode.irisa.fr/][ACM-IEEE International Conference on Formal Methods and Models for System Design (MEMOCODE)]]          | May            |          |
-| [[http://www.fdl-conference.org/][Forum on specification & Design Languages (FDL)]]                                                      | April          | B2       |
+| [[http://www.fdl-conference.org/][Forum on Specification & Design Languages (FDL)]]                                                      | April          | B2       |
 | [[https://www.scopesconf.org/][International Workshop on Software and Compilers for Embedded Systems (SCOPES)]]                       | February       |          |
 | [[http://dsd-seaa2018.fit.cvut.cz/main/][Euromicro Conference on Digital System Design (DSD)]]                                                  | April          | B1       |
 | [[https://iccad.com/][International Conference On Computer Aided Design (ICCAD)]]                                            |                | A1       |
@@ -60,15 +60,17 @@ Scopus percentile
 | [[https://www.recosoc.org/][International Symposium on Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC)]]            | April          | B1       |
 | [[http://www.reconfig.org/][International Conference on Reconfigurable Computing and FPGAs (ReConFig)]]                            | August         | B1       |
 | [[https://icfpconference.org/][ACM SIGPLAN International Conference on Functional Programming (ICFP)]]                                |                |          |
-| [[https://icfp18.sigplan.org/track/haskellsymp-2018-papers][The ACM SIGPLAN Haskell Symposium]]                                                                    | March          | B4       |
 | [[https://www.hipeac.net/][International Conference on High Performance and Embedded Architectures and Compilers (HiPEAC)]]       |                |          |
 | [[https://conf.researchr.org/home/LCTES-2018][ACM SIGPLAN/SIGBED Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)]]        | February       | B2       |
 | [[http://sites.ieee.org/tcrts/2018/03/13/1335/][IEEE International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)]]   | April          | B1       |
-| [[http://www.petrinets2019.de/call-for-papers-acsd-2019/][International Conference on Application of Concurrency to System Design (ACSD)]]                       | January        |          |
 | [[https://www.sigapp.org/sac/sac2020/][ACM Symposium on Applied Computing (SAC)]]                                                             | September      | A1       |
 | [[https://sites.google.com/site/acmracs2018/][ACM Research in Adaptive and Convergent Systems (RACS)]]                                               | May            | B2       |
+| [[https://www.itng.info/][Springer Information Technology: New Generations (ITNG)]]                                              | October        | B1       |
+| [[https://dasconline.org/][IEEE/AIAA Digital Avionics Systems Conference (DASC)]]                                                 | March          |          |
+| [[https://embeddedcomputing.meconet.me/][IEEE Mediterranean Conference on Embedded Systems (MECO)]]                                             | March          |          |
+| [[https://www.intercon.org.pe/][IEEE International Conference on Electronics, Electrical Engineering and Computing (INTERCON)]]        | May            |          |
 |------------------------------------------------------------------------------------------------------+----------------+----------|
-(c) according to Brazilian CAPES rank, from 2019
+(a) according to Brazilian CAPES rank, from 2019
 
 
 ** Tools to verify journals information and rankings
@@ -92,6 +94,9 @@ Scopus percentile
     » [[https://www.scopus.com/sources][Scopus]]
 
 *** Brazilian rank related to computer science and real-time embedded systems  (/in Portuguese/)  
-» [[https://www.capes.gov.br/images/documentos/Qualis_periodicos_2016/Qualis_conferencia_ccomp.pdf][Rank from 2016]]
+    » [[https://www.capes.gov.br/images/documentos/Qualis_periodicos_2016/Qualis_conferencia_ccomp.pdf][Rank from 2016]]
 
-» [[https://www.capes.gov.br/images/stories/download/avaliacao/Comunicado_004_2012_Ciencia_da_Computacao.pdf][Rank from 2012]]
+    » [[https://www.capes.gov.br/images/stories/download/avaliacao/Comunicado_004_2012_Ciencia_da_Computacao.pdf][Rank from 2012]]
+
+*** Guide to Research
+    » [[https://www.guide2research.com/][Guide2Research]]
