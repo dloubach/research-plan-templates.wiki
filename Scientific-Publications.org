@@ -14,24 +14,26 @@ Here it follows some [good] references to help you in the writing process.\\
 |---------------------------------------------------------------------------------------+----------+---------+------------|
 | Journal                                                                               | Rank (a) | JIF (b) | Scopus (c) |
 |---------------------------------------------------------------------------------------+----------+---------+------------|
-| [[https://ieeeaccess.ieee.org/][IEEE Access]]                                                                           | B3       |   3.745 |         84 |
-| [[http://trets.acm.org/][ACM Transactions on Reconfigurable Technology and Systems (TRETS)]]                     | B1       |   1.125 |         66 |
-| [[http://tecs.acm.org/][ACM Transactions on Embedded Computing Systems (TECS)]]                                 | B1       |   1.530 |         62 |
-| [[https://www.computer.org/web/tc][IEEE Transactions on Computers (TC)]]                                                   | A1       |   2.711 |         93 |
-| [[http://todaes.acm.org/][ACM Transactions on Design Automation of Electronic Systems (TODAES)]]                  | B1       |   0.852 |         54 |
+| [[https://ieeeaccess.ieee.org/][IEEE Access]]                                                                           | B3       |   3.745 |         87 |
+| [[http://trets.acm.org/][ACM Transactions on Reconfigurable Technology and Systems (TRETS)]]                     | B1       |   1.125 |         75 |
+| [[http://tecs.acm.org/][ACM Transactions on Embedded Computing Systems (TECS)]]                                 | B1       |   1.530 |         66 |
+| [[https://www.computer.org/web/tc][IEEE Transactions on Computers (TC)]]                                                   | A1       |   2.711 |         89 |
+| [[http://todaes.acm.org/][ACM Transactions on Design Automation of Electronic Systems (TODAES)]]                  | B1       |   0.852 |         47 |
 | [[http://tvlsi.egr.duke.edu/][IEEE Transactions on Very Large Scale Integration (VLSI) Systems]]                      | A1       |   2.037 |         77 |
-| [[http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=2][Computer (Long Beach, Calif. Print)]]                                                   | A1       |   1.077 |         -- |
-| [[http://www.journals.elsevier.com/computers-and-electrical-engineering][Computers & Electrical Engineering]]                                                    | B1       |   2.663 |         85 |
-| [[http://www.journals.elsevier.com/parallel-computing][Parallel Computing]]                                                                    | A2       |   1.119 |         57 |
-| [[http://www.sosym.org/][Software and Systems Modeling (SoSyM)]]                                                 | B1       |   1.654 |         85 |
-| [[http://www.journals.elsevier.com/journal-of-systems-and-software][The Journal of Systems and Software]]                                                   | A2       |   2.450 |         90 |
-| [[http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=43][IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCADS)]] | A1       |   2.168 |         79 |
+| [[http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=2][Computer (IEEE CS)]]                                                                    | A1       |   4.419 |         90 |
+| [[http://www.journals.elsevier.com/computers-and-electrical-engineering][Computers & Electrical Engineering]]                                                    | B1       |   2.663 |         89 |
+| [[http://www.journals.elsevier.com/parallel-computing][Parallel Computing]]                                                                    | A2       |   1.119 |         58 |
+| [[http://www.sosym.org/][Software and Systems Modeling (SoSyM)]]                                                 | B1       |   1.876 |         84 |
+| [[http://www.journals.elsevier.com/journal-of-systems-and-software][Journal of Systems and Software]]                                                       | A2       |   2.450 |         89 |
+| [[http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=43][IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCADS)]] | A1       |   2.168 |         72 |
 | [[http://digital-library.theiet.org/content/journals/iet-cdt][IET Computers & Digital Techniques]]                                                    | B1       |   0.803 |         41 |
-| [[https://link.springer.com/journal/10617][Design Automation for Embedded Systems]]                                                | B1       |   2.767 |         56 |
-| [[http://www.journals.elsevier.com/microprocessors-and-microsystems][Microprocessors and Microsystems: Embedded Hardware Design (MICPRO)]]                   | B1       |   1.161 |         59 |
+| [[https://link.springer.com/journal/10617][Design Automation for Embedded Systems]]                                                | B1       |   2.767 |         72 |
+| [[http://www.journals.elsevier.com/microprocessors-and-microsystems][Microprocessors and Microsystems (MICPRO)]]                                             | B1       |   1.161 |         54 |
+| [[https://www.mdpi.com/journal/information][Information]]                                                                           | B2       |      -- |         54 |
+| [[https://www.inderscience.com/jhome.php?jcode=ijes][International Journal of Embedded Systems]]                                             | B2       |      -- |         17 |
 |---------------------------------------------------------------------------------------+----------+---------+------------|
 (a) according to Brazilian CAPES rank in the area of computer science, from
-2013-2016 period; (b) 2019 journal impact factor according to [[https://jcr.incites.thomsonreuters.com/][JCR]]; (c) 2019
+2013-2016 period; (b) 2019 journal impact factor according to [[https://jcr.incites.thomsonreuters.com/][JCR]]; (c) 2020
 Scopus percentile
 
 
