@@ -9,6 +9,8 @@ Here it follows some [good] references to help you in the writing process.\\
 
 » [[https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/][How to write a great research paper by Simon Peyton Jones]]
 
+And here, a [[https://www.es.ele.tue.nl/~kgoossens/guidelines_v2.3.pdf]["Document Guideline"]] from Kees Goossens.
+
 
 ** Some journals related to the embedded systems area
 |---------------------------------------------------------------------------------------+----------+---------+------------|
